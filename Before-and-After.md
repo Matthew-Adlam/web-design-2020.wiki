@@ -1,1 +1,2 @@
-stuff will go here
+Adding Science and English to the input
+
