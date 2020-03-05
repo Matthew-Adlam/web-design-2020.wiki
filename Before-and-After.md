@@ -1,2 +1,2 @@
-Adding Science and English to the input
+Adding Science and English to the input.
 
