@@ -2,7 +2,14 @@
 
 ## Not displaying images on small screens
 
-### Before
+### What it is on a big screen
+
+
+
+
+
+
+
 
 
 
