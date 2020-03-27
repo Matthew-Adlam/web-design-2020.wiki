@@ -1,2 +1,8 @@
-Adding Science and English to the input.
+# Before and After
+
+## Not displaying images on small screens
+
+### Before
+
+
 
