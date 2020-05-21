@@ -14,4 +14,4 @@ All images in this website are labelled for non-commercial reuse. I used the goo
 
 ## Accessibility
 
-The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now) 
+The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now). The website is 
