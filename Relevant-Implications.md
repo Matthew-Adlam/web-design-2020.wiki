@@ -14,4 +14,14 @@ All images in this website are labelled for non-commercial reuse. I used the goo
 
 ## Accessibility
 
-The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now). The website is 
+The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now). 
+
+## End user
+
+I feel my website does what the end user wants it to do. It has a few tips, links to helpful resources and a study log. It is accessible on all supported devices and has simple language to understand.
+
+## Functionality
+
+I have tested my website on multiple browsers, and there appears to be no difference in performance. All the links work correctly(aside from the one to this repo, as it contains passwords, which I will remove once this is public). 
+
+
