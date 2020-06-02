@@ -1,5 +1,7 @@
 # Commits
 
+View the list of commits [here.](https://github.com/Matthew-Adlam/web-design-2020/commits/master?before=8b6c9741a1e23e978ee5ad7f508ed7c594536375+35)
+
 ## 17/02
 [Initial Commit](https://github.com/Matthew-Adlam/web-design-2020/commit/5e82fde8bbaacdab31cb8b25282e504f3ef3b082)
 This is the initial upload of all the files.
@@ -75,3 +77,45 @@ Beginning PHP and SQL
 
 [Making the PHP upload to database](https://github.com/Matthew-Adlam/web-design-2020/commit/0218fa525b2dedd1dde26fd80079c791dbff8031)
 Making the PHP upload to the database
+
+## 02/03
+
+[Upload the display page](https://github.com/Matthew-Adlam/web-design-2020/commit/1ee3f34fd88b36dd76af056eda0a9663cd0ca39a)
+Uploading the display page
+
+[Creates test - later reverted the same day](https://github.com/Matthew-Adlam/web-design-2020/commit/2b8f800754d6fe92301a9934c782ea0064723271)
+Creates test
+
+[Connect.php](https://github.com/Matthew-Adlam/web-design-2020/commit/5a875a4513c35329ea5ebd01346e447cac62e921)
+Adds connect.php
+
+[Deletes test](https://github.com/Matthew-Adlam/web-design-2020/commit/a41de5d4f4609f9f98c29b9ddf65cdd94c4fb492)
+Deletes test
+
+## 03/03
+
+[Updates PHP](https://github.com/Matthew-Adlam/web-design-2020/commit/09dfbc6143c488b3312f57c9ebda0b33cbf380bf)
+Updates my PHP pages - the ones with actual PHP
+
+## 05/03
+
+[More Updates](https://github.com/Matthew-Adlam/web-design-2020/commit/1b5967af84d35981d4f02e93d60efc296773dd81)
+More Updates
+
+## 06/03
+
+[Reworking home page navigation pt1](https://github.com/Matthew-Adlam/web-design-2020/commit/1b5967af84d35981d4f02e93d60efc296773dd81) Reworking home page navigation pt1
+
+[Reworking home page navigation pt2](https://github.com/Matthew-Adlam/web-design-2020/commit/60663175fca2d096abf8f583aac9a0caea82a286) Reworking home page navigation pt2
+
+## 09/03
+
+[Deleting unnecessary page](https://github.com/Matthew-Adlam/web-design-2020/commit/c7b192812cc40f6eb7b055a4b716bcdf50a775e7) Deletes unnecessary page
+
+[Reworking home page navigation pt3](https://github.com/Matthew-Adlam/web-design-2020/commit/ceb52be4dee6ae4098451134825d6468dd2c57f8) Reworking home page navigation pt3
+
+## 10/03
+
+[First content page](https://github.com/Matthew-Adlam/web-design-2020/commit/5665fa47f2126724df00fc5ae35f6ce90ed3fca3) First content page
+
+[Deleting more unnecessary pages](https://github.com/Matthew-Adlam/web-design-2020/commit/152cdc2b1bc99bd041a0714a689f1440ee927baa) Deleting more unnecessary pages
