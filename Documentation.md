@@ -25,7 +25,7 @@ I made this change because images are unnecessary, I used them as a bit of a fil
 ### After code
 ![after2code](https://user-images.githubusercontent.com/25237716/83472815-38260e80-a4dc-11ea-8e2b-9e8ea505c8a7.png)
 
-
+I made this change because I realised that just having a time was not enough, as it gave a specific time instead of a range.
 
 
 
