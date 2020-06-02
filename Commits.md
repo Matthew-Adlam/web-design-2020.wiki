@@ -44,14 +44,34 @@ Adds new files
 ## 24/02
 
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/c0b45a1d97d1e600574b73f051d601c805e572b1)
+
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/388388ecac9b04649219a4608373d32cb318212a)
+
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/94859c0337cbadb133eb7d5f5215d29cdee0662e)
+
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/51f97d3c7cc643d99523ccb8e7011af8a9bc4d7a)
+
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/3a2576265c726e23728a7a43d32aa000b80fb730)
+
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/d8380cb331d049f22b264acad303ad485f3962e4)
+
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/21061bdc632160ab8141d38308f409c8f2ee560b)
+
 [Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/fa46bdd43dc8cdda316ecc0c37c058bdaea4c896)
 
+Deleting - later reverted - I was restarting
 
+## 25/02
 
+[Bug Fixes](https://github.com/Matthew-Adlam/web-design-2020/commit/2dcde68d0cceaa78aa475c18b6e05b2fee6ea14d)
+Bug Fixes
 
+## 27/02
+
+[Starting PHP/SQL](https://github.com/Matthew-Adlam/web-design-2020/commit/66d8690a65e39de1fa78009533cab50c77216196)
+Beginning PHP and SQL
+
+## 28/02
+
+[Making the PHP upload to database](https://github.com/Matthew-Adlam/web-design-2020/commit/0218fa525b2dedd1dde26fd80079c791dbff8031)
+Making the PHP upload to the database
