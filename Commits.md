@@ -119,3 +119,81 @@ More Updates
 [First content page](https://github.com/Matthew-Adlam/web-design-2020/commit/5665fa47f2126724df00fc5ae35f6ce90ed3fca3) First content page
 
 [Deleting more unnecessary pages](https://github.com/Matthew-Adlam/web-design-2020/commit/152cdc2b1bc99bd041a0714a689f1440ee927baa) Deleting more unnecessary pages
+
+## 12/03
+
+[Style Changes](https://github.com/Matthew-Adlam/web-design-2020/commit/2ae9e64f627767007b4e05dcdcca012efd2513ca) More style changes
+
+## 16/03
+
+[More content](https://github.com/Matthew-Adlam/web-design-2020/commit/1a1cb3d4a9a11f889dc29b4159a211e5d9a4a029)
+More content
+
+[Add images](https://github.com/Matthew-Adlam/web-design-2020/commit/3e500f75eeec2effa51f5a6e0c653c929bd1b2c2) Add images
+
+[Deleting more unnecessary pages](https://github.com/Matthew-Adlam/web-design-2020/commit/c3851694fd546d2433a639d244814f52f5c3e25d) Deleting more unnecessary pages
+
+## 19/03
+
+[Update readme](https://github.com/Matthew-Adlam/web-design-2020/commit/f4cab7c25f3ec8c7cc2fe1df7c06b9ed5070fa41) Update readme.md
+
+[More content](https://github.com/Matthew-Adlam/web-design-2020/commit/995e3de58ec441f3040d3c839a93377f83c57734) More content
+
+## 20/03
+
+[Small changes](https://github.com/Matthew-Adlam/web-design-2020/commit/d44250b9334b11fb745d0b97c371c392e766eba7) Small changes
+
+## 23/03
+
+[More small changes](https://github.com/Matthew-Adlam/web-design-2020/commit/19c6603db215ca8e4800a4e58c34e12bb09a7b07) More small changes
+
+## 27/03
+
+[Add images](https://github.com/Matthew-Adlam/web-design-2020/commit/83610a9980aade25e7ba339a3eb6374792fdc146) Add images
+
+[Deleting more unnecessary pages](https://github.com/Matthew-Adlam/web-design-2020/commit/7f5e71a8fb5cfdb7dbe8c96c27dc7cd74778aacb) Delete more unnecessary pages
+
+[Mistake correction](https://github.com/Matthew-Adlam/web-design-2020/commit/4077389af8c63240db9d6fc9b0f496f7f428131c) Mistake correction
+
+[Create test (AGAIN)](https://github.com/Matthew-Adlam/web-design-2020/commit/b0a68b3fe09b9df9c447d7f8e5ad07c9fcdf7011) Creates yet another test
+
+[Adds more images for wiki](https://github.com/Matthew-Adlam/web-design-2020/commit/485e1e33c243c95ad8e18acb670976c403462a58) Adds more images for wiki
+
+## 05/05 Lockdown happened, ok?
+
+[Changes](https://github.com/Matthew-Adlam/web-design-2020/commit/8dd61e5db46294d6b55e907f558ccba0d1079d2d) Changes
+
+## 18/05
+
+[Creates license](https://github.com/Matthew-Adlam/web-design-2020/commit/c2264bb989c193e372e2cea9876fadb147982306) Creates license
+
+[Creates license](https://github.com/Matthew-Adlam/web-design-2020/commit/6e275c4640dabdebf0a3d6a83d77dc365ad473fe) Creates license
+
+[More updates](https://github.com/Matthew-Adlam/web-design-2020/commit/baae36092f38b712767e20741d656a7f4848f4c6) More updates
+
+## 19/05
+
+[Style changes](https://github.com/Matthew-Adlam/web-design-2020/commit/dbef3650f8d68665ad2904fe96aba4349b201b6f) Style changes
+
+## 21/05
+
+[Deleting more unnecessary pages](https://github.com/Matthew-Adlam/web-design-2020/commit/20a471342aad1ec25065d5a5f30d8068a374ffa8) Deleting more unnecessary pages
+
+[More updates](https://github.com/Matthew-Adlam/web-design-2020/commit/a55c51ad766d8879c0228ea362285aa1dfaed7e7) More updates
+
+## 22/05
+
+[Deleting more unnecessary pages](https://github.com/Matthew-Adlam/web-design-2020/commit/de23d5a528851f1c0a06941a86e42272330bca7e) Deleting more unnecessary pages
+
+[Deleting more unnecessary pages](https://github.com/Matthew-Adlam/web-design-2020/commit/f14e99034e1dfabafac2c3fe0ea07b19b5935501) Deleting more unnecessary pages
+
+[Adds favicon](https://github.com/Matthew-Adlam/web-design-2020/commit/703f13d4ae6ca72d395f8a4eee75b84e97dda71f) Adds favicon
+
+[Major style changes](https://github.com/Matthew-Adlam/web-design-2020/commit/1c2260a3cf72161e7a94f2f9df1091327ceff228) Major style changes
+
+## 25/05
+
+[Final style and content update pt1](https://github.com/Matthew-Adlam/web-design-2020/commit/56063a19df680979c76ae72797dfc94556e14d96) Final style and content update pt1
+
+
+
