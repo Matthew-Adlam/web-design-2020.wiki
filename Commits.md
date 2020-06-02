@@ -1,2 +1,57 @@
 # Commits
 
+## 17/02
+[Initial Commit](https://github.com/Matthew-Adlam/web-design-2020/commit/5e82fde8bbaacdab31cb8b25282e504f3ef3b082)
+This is the initial upload of all the files.
+
+[Add Readme](https://github.com/Matthew-Adlam/web-design-2020/commit/3aab7ac877b138d7a0a5495e3317221b21877aa4)
+This adds the readme.md file.
+
+[Create Test](https://github.com/Matthew-Adlam/web-design-2020/commit/0865cb72e4bf5cd538a02ba6a5177e6d3aa6d518)
+Creates test so I can upload images.
+
+[Update Styles](https://github.com/Matthew-Adlam/web-design2020/commit/379ad788b5bdc40f69747840354aaae6ae85bdee)
+Updates Styles
+
+## 18/02
+
+[More Style Changes](https://github.com/Matthew-Adlam/web-design-2020/commit/34678a2d1d12f852d1ee13b6b87087b9a33823c5)
+More changes to styling
+
+[New files and PHP change](https://github.com/Matthew-Adlam/web-design-2020/commit/67b47d19630d83d81437e5f113a04dd2e7612a73)
+Adds new files, and changes all files to .php
+
+[Delete index.html](https://github.com/Matthew-Adlam/web-design-2020/commit/fc032a8abff0d0d86e59105d83e73334a9b61fdd)
+As I don't need  .html files anymore
+
+[Delete mathshome.html](https://github.com/Matthew-Adlam/web-design-2020/commit/fc032a8abff0d0d86e59105d83e73334a9b61fdd)
+As I don't need a .html file anymore
+
+## 20/02
+
+[Adds new files](https://github.com/Matthew-Adlam/web-design-2020/commit/2164f8492fbf84665e8cd3667864ca524ec6a698)
+Adds new files
+
+[Delete Science (later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/f6902b93d1493fd25762fb94264b3ad0c6b73278)
+Deletes science page
+
+## 21/02
+
+[Adds new files](https://github.com/Matthew-Adlam/web-design-2020/commit/9325c9e4963bd8d801a14b81e5bf3f9cbbd0f409)
+[Adds more new files](https://github.com/Matthew-Adlam/web-design-2020/commit/39f6e07f369058e7610fdf0dd2b2803aa180a91d)
+Adds new files
+
+## 24/02
+
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/c0b45a1d97d1e600574b73f051d601c805e572b1)
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/388388ecac9b04649219a4608373d32cb318212a)
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/94859c0337cbadb133eb7d5f5215d29cdee0662e)
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/51f97d3c7cc643d99523ccb8e7011af8a9bc4d7a)
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/3a2576265c726e23728a7a43d32aa000b80fb730)
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/d8380cb331d049f22b264acad303ad485f3962e4)
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/21061bdc632160ab8141d38308f409c8f2ee560b)
+[Deleting(later reverted)](https://github.com/Matthew-Adlam/web-design-2020/commit/fa46bdd43dc8cdda316ecc0c37c058bdaea4c896)
+
+
+
+
