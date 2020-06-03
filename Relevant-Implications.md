@@ -20,7 +20,7 @@ The website is licensed under the Apache 2.0 license.
 
 ## Accessibility
 
-The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now). 
+The website is accessible for all devices of reasonable size (smallest size iPhone 5s, the smallest supported phone as of now). The colours are not a major factor of the website, so colourblind people should be able to use the website to the same degree as people that aren't colourblind. 
 
 ## End user
 
