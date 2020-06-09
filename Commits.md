@@ -1,6 +1,6 @@
 # Commits
 
-View the list of commits [here.](https://github.com/Matthew-Adlam/web-design-2020/commits/master?before=8b6c9741a1e23e978ee5ad7f508ed7c594536375+35)
+View the **full** list of commits [here.](https://github.com/Matthew-Adlam/web-design-2020/commits/master?before=8b6c9741a1e23e978ee5ad7f508ed7c594536375+35)
 
 ## 17/02
 [Initial Commit](https://github.com/Matthew-Adlam/web-design-2020/commit/5e82fde8bbaacdab31cb8b25282e504f3ef3b082)
