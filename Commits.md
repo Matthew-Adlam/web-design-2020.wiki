@@ -203,3 +203,6 @@ More content
 
 [Wiki Images](https://github.com/Matthew-Adlam/web-design-2020/commit/8b6c9741a1e23e978ee5ad7f508ed7c594536375) Wiki Images
 
+## 09/06
+
+[Title Fixes](https://github.com/Matthew-Adlam/web-design-2020/commit/5450b0126da4153635a5cdb162493e6cce12a179) Title Fixes
