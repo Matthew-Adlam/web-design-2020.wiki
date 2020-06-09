@@ -24,7 +24,7 @@ The website is accessible for all devices of reasonable size (smallest size iPho
 
 ## End user
 
-I feel my website does what the end user wants it to do. It has a few tips, links to helpful resources and a study log. It is accessible on all supported devices and has simple language to understand.
+I feel my website does what the end user wants it to do. It has a few tips, links to helpful resources and a study log, which is easy to use, and it is accessible on all supported devices and has simple language to understand.
 
 ## Functionality
 
