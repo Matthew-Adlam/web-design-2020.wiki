@@ -159,7 +159,7 @@ More content
 
 [Adds more images for wiki](https://github.com/Matthew-Adlam/web-design-2020/commit/485e1e33c243c95ad8e18acb670976c403462a58) Adds more images for wiki
 
-## 05/05 Lockdown happened, ok?
+## 05/05 Lockdown happened, ok? I had _way_ too much english
 
 [Changes](https://github.com/Matthew-Adlam/web-design-2020/commit/8dd61e5db46294d6b55e907f558ccba0d1079d2d) Changes
 
