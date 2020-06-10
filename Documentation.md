@@ -27,7 +27,11 @@ I made this change because images are unnecessary, I used them as a bit of a fil
 
 I made this change because I realised that just having a time was not enough, as it gave a specific time instead of a range.
 
+# Other Documentation
 
+The colour and font choices of the website is pretty basic. I mostly ignored fonts and colour, so long that they looked half decent. 
+
+When I got others to test my website, they found navigation fairly simple because of my 'back' links. 
 
 
 
