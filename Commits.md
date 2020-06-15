@@ -206,3 +206,7 @@ More content
 ## 09/06
 
 [Title Fixes](https://github.com/Matthew-Adlam/web-design-2020/commit/5450b0126da4153635a5cdb162493e6cce12a179) Title Fixes
+
+## 15/06
+
+[Delete connect.php](https://github.com/Matthew-Adlam/web-design-2020/commit/37c659c89ab84b7ed802ec263a0d3a7ecb2631e5)This is so I can make the repo public without leaking my database password.
